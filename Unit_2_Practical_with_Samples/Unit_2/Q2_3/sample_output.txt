@@ -1,0 +1,4 @@
+Addition result: 15.0
+Division by zero: handled with ZeroDivisionError
+Valid calculation history: [(1, 15.0)]
+Audit status printed after each attempt.

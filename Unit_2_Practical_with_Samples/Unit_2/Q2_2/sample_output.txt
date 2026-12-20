@@ -1,0 +1,5 @@
+Fibonacci (7 terms): [0, 1, 1, 2, 3, 5, 8]
+Factorial(5): 120
+Recursive sum of [2,4,6,8]: 20
+Binary search for 7 in [1,3,5,7,9]: Found
+Pipeline for [-3,2,4,-1,6]: clean=[2,4,6], evens=[2,4,6], discounted squares=[3.6,14.4,32.4]
