@@ -1,0 +1,9 @@
+Prime factors of 60: [2, 2, 3, 5]
+60 is not prime.
+153 is an Armstrong number and not a palindrome.
+GCD(12,18) = 6; LCM(12,18) = 36.
+4-row pyramid:
+1
+1 2
+1 2 3
+1 2 3 4

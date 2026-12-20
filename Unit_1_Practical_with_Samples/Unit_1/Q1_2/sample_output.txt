@@ -1,0 +1,5 @@
+Word count: 8
+Palindrome word: Madam
+Password: Strong@1234
+Rules passed: length, mixed case, digit, symbol, no spaces
+Strength score: 5/5
