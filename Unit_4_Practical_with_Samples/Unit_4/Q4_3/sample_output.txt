@@ -1,0 +1,3 @@
+Matrix shape: (30,4)
+Weekly view shape: (3,10,4)
+Includes row/column statistics, weekly slices, 90th percentile outliers and percentage shares.

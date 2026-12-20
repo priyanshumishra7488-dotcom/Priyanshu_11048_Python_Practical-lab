@@ -1,0 +1,1 @@
+Log analyzer reads server.log and creates report.txt and audit.txt. Total log entries: 20.

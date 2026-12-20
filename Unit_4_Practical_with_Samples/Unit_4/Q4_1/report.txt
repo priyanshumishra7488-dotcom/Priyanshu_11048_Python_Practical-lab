@@ -1,0 +1,6 @@
+SERVER LOG REPORT
+Total lines: 20
+INFO: 8
+WARNING: 5
+ERROR: 5
+Top 5 frequent words: server, info, error, warning, request
