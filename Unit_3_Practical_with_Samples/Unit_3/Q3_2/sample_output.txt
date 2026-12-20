@@ -1,0 +1,5 @@
+MONTHLY PAYROLL REPORT
+Aman | IT | Salary: 40000
+Riya | HR | Salary: 18000
+Karan | AI | Salary: 9000
+Total expenditure: 67000

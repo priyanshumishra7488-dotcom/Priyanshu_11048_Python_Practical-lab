@@ -1,0 +1,6 @@
+Two accounts created.
+Aman deposits 1000; Riya withdraws 500.
+Aman transfers 700 to Riya.
+Aman final balance: 5300
+Riya final balance: 3200
+Total accounts: 2

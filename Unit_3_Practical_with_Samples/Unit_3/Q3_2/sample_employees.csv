@@ -1,0 +1,4 @@
+emp_id,name,department,employee_type,base_salary,extra_details
+1,Aman,IT,FullTime,30000,HRA=5000;DA=3000;Bonus=2000
+2,Riya,HR,PartTime,0,Rate=300;Hours=60
+3,Karan,AI,Intern,0,Stipend=10000;Attendance=90
