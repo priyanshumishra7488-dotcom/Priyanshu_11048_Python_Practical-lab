@@ -1,0 +1,3 @@
+Rows after duplicate removal: 15
+Missing values imputed using median/mode.
+Total sales: 21540.00

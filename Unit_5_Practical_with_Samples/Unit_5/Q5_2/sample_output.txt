@@ -1,0 +1,2 @@
+20 student records, 5 subjects.
+Generated: subject_average.png, grade_distribution.png, percentage_histogram.png
